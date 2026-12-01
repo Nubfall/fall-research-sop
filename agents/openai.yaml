@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fall 科研全流程 SOP"
+  short_description: "复用 Fall 从构思、实验门禁与双轨监工到返修发表的全流程科研 SOP"
+  default_prompt: "使用 $fall-research-sop 按我的全流程科研 SOP 推进当前研究阶段：先定位所处阶段与唯一事实来源，再给出带门禁和验证边界的执行方案。"
